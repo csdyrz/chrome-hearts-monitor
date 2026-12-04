@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": {
     "092826AI6XXXXXX": {
       "missing": 0,
@@ -113,7 +113,7 @@
     },
     "162045CRYXXX274": {
       "missing": 0,
-      "oos_streak": 81,
+      "oos_streak": 82,
       "status": "oos"
     },
     "164943XXXXXX140": {
@@ -195,7 +195,7 @@
       "notified": {
         "补货": 1792161337
       },
-      "oos_streak": 16216,
+      "oos_streak": 16217,
       "status": "oos"
     },
     "177732CRYXXX042": {
@@ -293,7 +293,7 @@
       "notified": {
         "补货": 1788614004
       },
-      "oos_streak": 29652,
+      "oos_streak": 29653,
       "status": "oos"
     },
     "202334AFWXXX030": {
