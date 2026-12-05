@@ -190,7 +190,7 @@
     },
     "177730CRYXXX013": {
       "missing": 0,
-      "oos_streak": 0,
+      "oos_streak": 1,
       "status": "in_stock"
     },
     "177731CRYXXX042": {
@@ -198,7 +198,7 @@
       "notified": {
         "补货": 1792161337
       },
-      "oos_streak": 16519,
+      "oos_streak": 16520,
       "status": "oos"
     },
     "177732CRYXXX042": {
@@ -296,7 +296,7 @@
       "notified": {
         "补货": 1788614004
       },
-      "oos_streak": 29955,
+      "oos_streak": 29956,
       "status": "oos"
     },
     "202334AFWXXX030": {
