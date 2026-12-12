@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": {
     "092826AI6XXXXXX": {
       "missing": 0,
@@ -39,7 +39,7 @@
       "notified": {
         "补货": 1795642306
       },
-      "oos_streak": 517,
+      "oos_streak": 518,
       "status": "oos"
     },
     "162008CRYXXX271": {
@@ -71,7 +71,7 @@
       "notified": {
         "补货": 1796379797
       },
-      "oos_streak": 1266,
+      "oos_streak": 1267,
       "status": "oos"
     },
     "164943XXXXXX140": {
@@ -153,7 +153,7 @@
       "notified": {
         "补货": 1792161337
       },
-      "oos_streak": 18573,
+      "oos_streak": 18574,
       "status": "oos"
     },
     "177732CRYXXX042": {
@@ -211,25 +211,6 @@
       "oos_streak": 0,
       "status": "delisted"
     },
-    "196637F1PXXX335": {
-      "delisted_at": 1793131493,
-      "missing": 0,
-      "notified": {
-        "上新": 1793124043
-      },
-      "oos_streak": 0,
-      "status": "delisted"
-    },
-    "196639F1PXXX883": {
-      "delisted_at": 1793131493,
-      "missing": 0,
-      "notified": {
-        "上新": 1793124043,
-        "补货": 1793129049
-      },
-      "oos_streak": 0,
-      "status": "delisted"
-    },
     "201583AFWXXX033": {
       "missing": 0,
       "oos_streak": 0,
@@ -251,7 +232,7 @@
       "notified": {
         "补货": 1788614004
       },
-      "oos_streak": 32009,
+      "oos_streak": 32010,
       "status": "oos"
     },
     "202334AFWXXX030": {
