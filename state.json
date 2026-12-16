@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": {
     "092826AI6XXXXXX": {
       "missing": 0,
@@ -71,7 +71,7 @@
       "notified": {
         "补货": 1796379797
       },
-      "oos_streak": 2047,
+      "oos_streak": 2048,
       "status": "oos"
     },
     "164943XXXXXX140": {
@@ -119,7 +119,7 @@
       "status": "in_stock"
     },
     "175364RA7XXX445": {
-      "missing": 0,
+      "missing": 1,
       "notified": {
         "上新": 1797271255
       },
@@ -164,7 +164,7 @@
       "notified": {
         "补货": 1792161337
       },
-      "oos_streak": 19354,
+      "oos_streak": 19355,
       "status": "oos"
     },
     "177732CRYXXX042": {
@@ -243,7 +243,7 @@
       "notified": {
         "补货": 1788614004
       },
-      "oos_streak": 32790,
+      "oos_streak": 32791,
       "status": "oos"
     },
     "202334AFWXXX030": {
@@ -281,7 +281,7 @@
       "status": "in_stock"
     },
     "216257RA7XXX445": {
-      "missing": 0,
+      "missing": 1,
       "notified": {
         "上新": 1797271255
       },
