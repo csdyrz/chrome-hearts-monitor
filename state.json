@@ -71,7 +71,7 @@
       "notified": {
         "补货": 1796379797
       },
-      "oos_streak": 2048,
+      "oos_streak": 2049,
       "status": "oos"
     },
     "164943XXXXXX140": {
@@ -119,12 +119,13 @@
       "status": "in_stock"
     },
     "175364RA7XXX445": {
-      "missing": 1,
+      "delisted_at": 1797396630,
+      "missing": 0,
       "notified": {
         "上新": 1797271255
       },
-      "oos_streak": 130,
-      "status": "oos"
+      "oos_streak": 0,
+      "status": "delisted"
     },
     "175740XXXXXX273": {
       "missing": 0,
@@ -164,7 +165,7 @@
       "notified": {
         "补货": 1792161337
       },
-      "oos_streak": 19355,
+      "oos_streak": 19356,
       "status": "oos"
     },
     "177732CRYXXX042": {
@@ -243,7 +244,7 @@
       "notified": {
         "补货": 1788614004
       },
-      "oos_streak": 32791,
+      "oos_streak": 32792,
       "status": "oos"
     },
     "202334AFWXXX030": {
@@ -281,12 +282,13 @@
       "status": "in_stock"
     },
     "216257RA7XXX445": {
-      "missing": 1,
+      "delisted_at": 1797396630,
+      "missing": 0,
       "notified": {
         "上新": 1797271255
       },
       "oos_streak": 0,
-      "status": "in_stock"
+      "status": "delisted"
     },
     "21978827FE50010": {
       "delisted_at": 1794686591,
