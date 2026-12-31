@@ -71,7 +71,7 @@
       "notified": {
         "补货": 1796379797
       },
-      "oos_streak": 8379,
+      "oos_streak": 8380,
       "status": "oos"
     },
     "164943XXXXXX140": {
@@ -168,7 +168,7 @@
       "notified": {
         "补货": 1792161337
       },
-      "oos_streak": 25686,
+      "oos_streak": 25687,
       "status": "oos"
     },
     "177732CRYXXX042": {
@@ -231,12 +231,6 @@
       "oos_streak": 0,
       "status": "in_stock"
     },
-    "201584AFWXXX030": {
-      "delisted_at": 1794854898,
-      "missing": 0,
-      "oos_streak": 0,
-      "status": "delisted"
-    },
     "201585AFWXXX030": {
       "missing": 0,
       "notified": {
@@ -250,7 +244,7 @@
       "notified": {
         "补货": 1788614004
       },
-      "oos_streak": 39122,
+      "oos_streak": 39123,
       "status": "oos"
     },
     "202334AFWXXX030": {
